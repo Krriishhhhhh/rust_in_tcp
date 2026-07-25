@@ -1,7 +1,7 @@
 [package]
 name = "trust"
 version = "0.1.0"
-authors = ["Jon Gjengset <jon@thesquareplanet.com>"]
+authors = ["Krish Garg <krishgargakio@gmail.com>"]
 edition = "2018"
 
 [dependencies]
